@@ -1,0 +1,1 @@
+http://www.iquranaccess.com/iQuran/QuranSearch/iQuranSimpleSearch.aspx
